@@ -1,0 +1,146 @@
+[
+  {
+    "title": "SmartThinker: Progressive Chain-of-Thought Length Calibration for Efficient Large Language Model Reasoning",
+    "authors": [
+      "Chenzhi Hu",
+      "Qinzhe Hu",
+      "Yuhang Xu"
+    ],
+    "arxiv_id": "2603.08000v1",
+    "published": "2026-03-09T06:08:14+00:00",
+    "abstract": "Large reasoning models (LRMs) like OpenAI o1 and DeepSeek-R1 achieve high accuracy on complex tasks by adopting long chain-of-thought (CoT) reasoning paths. However, the inherent verbosity of these processes frequently results in redundancy and overthinking. To address this issue, existing works leverage Group Relative Policy Optimization (GRPO) to reduce LRM output length, but their static length reward design cannot dynamically adapt according to the relative problem difficulty and response le",
+    "extracted": {
+      "research_question": "How to reduce the redundancy and overthinking in large reasoning models (LRMs) that use long chain-of-thought (CoT) reasoning paths, without compromising accuracy, by dynamically adapting to problem difficulty and response length distribution?",
+      "methodology": "Proposes SmartThinker, a novel GRPO-based efficient reasoning method with progressive CoT length calibration. It dynamically estimates the optimal length with peak accuracy during training to guide overlong responses, and dynamically modulates the length reward coefficient to avoid penalizing correct reasoning paths.",
+      "key_findings": [
+        "Achieves up to 52.5% average length compression with improved accuracy.",
+        "Achieves up to 16.6% accuracy improvement on challenging benchmarks like AIME25."
+      ],
+      "limitations": "No explicit limitations mentioned in the abstract.",
+      "contributions": [
+        "Dynamically estimates optimal length with peak accuracy during training to reduce response length while sustaining accuracy.",
+        "Dynamically modulates the length reward coefficient to avoid unwarranted penalization of correct reasoning paths."
+      ],
+      "keywords": [
+        "Chain-of-Thought (CoT)",
+        "Group Relative Policy Optimization (GRPO)",
+        "Large Reasoning Models (LRMs)",
+        "Length Calibration",
+        "Efficient Reasoning"
+      ]
+    }
+  },
+  {
+    "title": "SCPatcher: Automated Smart Contract Code Repair via Retrieval-Augmented Generation and Knowledge Graph",
+    "authors": [
+      "Xiaoqi Li",
+      "Shipeng Ye",
+      "Wenkai Li"
+    ],
+    "arxiv_id": "2604.00687v1",
+    "published": "2026-04-01T09:44:45+00:00",
+    "abstract": "Smart contract vulnerabilities can cause substantial financial losses due to the immutability of code after deployment. While existing tools detect vulnerabilities, they cannot effectively repair them. In this paper, we propose SCPatcher, a framework that combines retrieval-augmented generation with a knowledge graph for automated smart contract repair. We construct a knowledge graph from 5,000 verified Ethereum contracts, extracting function-level relationships to build a semantic network. This",
+    "extracted": {
+      "research_question": "How to effectively and automatically repair smart contract vulnerabilities, given that existing tools can detect but not fix them?",
+      "methodology": "Proposes SCPatcher, a framework combining retrieval-augmented generation with a knowledge graph. Constructs a knowledge graph from 5,000 verified Ethereum contracts to extract function-level relationships and build a semantic network. Uses this graph as an external knowledge base to enhance Large Language Model reasoning. Implements a two-stage repair strategy: initial knowledge-guided repair followed by Chain-of-Thought reasoning for complex vulnerabilities.",
+      "key_findings": [
+        "Achieves an 81.5% overall repair rate on a diverse set of vulnerable contracts.",
+        "Achieves a 91.0% compilation pass rate.",
+        "Substantially outperforms existing methods."
+      ],
+      "limitations": "No explicit limitations are mentioned in the provided abstract.",
+      "contributions": "Introduces SCPatcher, a novel framework for automated smart contract repair that integrates retrieval-augmented generation with a knowledge graph to enable precise vulnerability patching.",
+      "keywords": [
+        "Smart Contract",
+        "Vulnerability Repair",
+        "Retrieval-Augmented Generation",
+        "Knowledge Graph",
+        "Automated Code Repair"
+      ]
+    }
+  },
+  {
+    "title": "StretchBot: A Neuro-Symbolic Framework for Adaptive Guidance with Assistive Robots",
+    "authors": [
+      "Luca Vogelgesang",
+      "Ahmed Mehdi Soltani",
+      "Mohammadhossein Khojasteh"
+    ],
+    "arxiv_id": "2604.00628v1",
+    "published": "2026-04-01T08:33:09+00:00",
+    "abstract": "Assistive robots have growing potential to support physical wellbeing in home and healthcare settings, for example, by guiding users through stretching or rehabilitation routines. However, existing systems remain largely scripted, which limits their ability to adapt to user state, environmental context, and interaction dynamics. In this work, we present StretchBot, a hybrid neuro-symbolic robotic coach for adaptive assistive guidance. The system combines multimodal perception with knowledge-grap",
+    "extracted": {
+      "research_question": "How can assistive robots move beyond scripted guidance to provide adaptive assistance that responds to user state, environmental context, and interaction dynamics during stretching or rehabilitation routines?",
+      "methodology": "Developed StretchBot, a hybrid neuro-symbolic robotic coach combining multimodal perception with knowledge-graph-grounded large language model reasoning. Conducted an exploratory pilot comparison between scripted and adaptive guidance with three participants.",
+      "key_findings": [
+        "The adaptive condition improved perceived adaptability and contextual relevance.",
+        "Scripted guidance remained competitive in smoothness and predictability.",
+        "Structured actionable knowledge can help ground language-model-based adaptation in embodied assistive interaction."
+      ],
+      "limitations": "The study was an exploratory pilot with only three participants, highlighting the need for larger, longitudinal studies to evaluate robustness, generalizability, and long-term user experience.",
+      "contributions": "Presented StretchBot, a neuro-symbolic framework for adaptive guidance with assistive robots that combines multimodal perception with knowledge-graph-grounded LLM reasoning to support context-aware adjustments while maintaining structured routines.",
+      "keywords": [
+        "neuro-symbolic",
+        "assistive robots",
+        "adaptive guidance",
+        "large language model",
+        "knowledge graph"
+      ]
+    }
+  },
+  {
+    "title": "Box Maze: A Process-Control Architecture for Reliable LLM Reasoning",
+    "authors": [
+      "Zou Qiang"
+    ],
+    "arxiv_id": "2603.19182v1",
+    "published": "2026-03-19T17:41:18+00:00",
+    "abstract": "Large language models (LLMs) demonstrate strong generative capabilities but remain vulnerable to hallucination and unreliable reasoning under adversarial prompting. Existing safety approaches -- such as reinforcement learning from human feedback (RLHF) and output filtering -- primarily operate at the behavioral level and may lack explicit architectural mechanisms for enforcing reasoning process integrity.\n  This paper proposes the Box Maze framework, a conceptual process-control architecture tha",
+    "extracted": {
+      "research_question": "How to improve the reliability and reduce hallucination in large language model reasoning through explicit architectural mechanisms for enforcing reasoning process integrity, rather than just behavioral-level approaches.",
+      "methodology": "Proposed the Box Maze framework, a conceptual process-control architecture that decomposes LLM reasoning into three explicit layers: memory grounding, structured inference, and boundary enforcement. Conducted preliminary simulation-based evaluation involving progressive boundary erosion scenarios across multiple heterogeneous LLM systems (DeepSeek-V3, Doubao, Qwen) with n=50 adversarial scenarios.",
+      "key_findings": [
+        "Explicit cognitive control layers may improve consistency in boundary maintenance.",
+        "Architectural constraints reduced boundary failure rates from approximately 40% (baseline RLHF) to below 1% under adversarial conditions."
+      ],
+      "limitations": "Current validation is simulation-based.",
+      "contributions": "Proposed the Box Maze framework as a process-control architecture for reliable LLM reasoning, demonstrating that process-level control may offer a promising direction for improving reliability in large language model reasoning.",
+      "keywords": [
+        "Box Maze",
+        "process-control architecture",
+        "LLM reasoning",
+        "boundary enforcement",
+        "adversarial prompting"
+      ]
+    }
+  },
+  {
+    "title": "DyJR: Preserving Diversity in Reinforcement Learning with Verifiable Rewards via Dynamic Jensen-Shannon Replay",
+    "authors": [
+      "Long Li",
+      "Zhijian Zhou",
+      "Tianyi Wang"
+    ],
+    "arxiv_id": "2603.16157v1",
+    "published": "2026-03-17T06:20:56+00:00",
+    "abstract": "While Reinforcement Learning (RL) enhances Large Language Model reasoning, on-policy algorithms like GRPO are sample-inefficient as they discard past rollouts. Existing experience replay methods address this by reusing accurate samples for direct policy updates, but this often incurs high computational costs and causes mode collapse via overfitting. We argue that historical data should prioritize sustaining diversity rather than simply reinforcing accuracy. To this end, we propose Dynamic Jensen",
+    "extracted": {
+      "research_question": "How to improve the sample efficiency of on-policy reinforcement learning algorithms for large language model reasoning while preserving diversity and preventing mode collapse caused by overfitting to past accurate samples?",
+      "methodology": "Proposes Dynamic Jensen-Shannon Replay (DyJR), a regularization framework with two innovations: (1) A Time-Sensitive Dynamic Buffer using FIFO and adaptive sizing to retain temporally proximal samples, and (2) Jensen-Shannon Divergence Regularization that replaces direct gradient updates with a distributional constraint to prevent diversity collapse.",
+      "key_findings": [
+        "DyJR significantly outperforms GRPO and baselines like RLEP and Ex-GRPO on mathematical reasoning and Text-to-SQL benchmarks.",
+        "DyJR maintains training efficiency comparable to the original GRPO.",
+        "DyJR enhances diversity and mitigates over-reliance on Rank-1 tokens, as shown through analysis of Rank-k token probability evolution."
+      ],
+      "limitations": "No explicit limitations mentioned in the abstract.",
+      "contributions": "Introduces DyJR, a simple yet effective regularization framework that prioritizes sustaining diversity in historical data rather than simply reinforcing accuracy, addressing sample inefficiency and mode collapse in on-policy RL algorithms for LLM reasoning.",
+      "keywords": [
+        "Reinforcement Learning",
+        "Experience Replay",
+        "Jensen-Shannon Divergence",
+        "Mode Collapse",
+        "Large Language Model Reasoning"
+      ]
+    }
+  }
+]
